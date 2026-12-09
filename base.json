@@ -23,6 +23,7 @@
   "dependencyDashboard": true,
   "recreateWhen": "always",
   "semanticCommits": "enabled",
+  "commitBody": "[skip ci]",
   "lockFileMaintenance": { "enabled": true },
   "forkProcessing": "enabled",
   "packageRules": [
